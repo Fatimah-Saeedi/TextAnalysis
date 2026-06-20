@@ -1,8 +1,7 @@
 ﻿# NLP Text Analysis 
 
 ## Overview
-This repository contains two beginner-level Natural Language Processing (NLP) projects.  
-The goal is to explore basic text processing techniques and simple translation analysis using Python.
+This repository contains three beginner-level Natural Language Processing (NLP) projects that explore language through computational analysis. It focuses on comparing translations and litetary texts by examining lexical choices, vocabulary diversity and sentence structure. The projects are designed to capture stylistic differences between texts using measurable linguistic features with Python-based NLP tools.
 
 ## Book Analysis
 This project analyzes a book chapter to extract linguistic and statistical features.
@@ -39,6 +38,23 @@ This project compares human and machine translations using simple statistical me
 
 ---
 
+## Book comparison
+A Python-based NLP project for comparing literary texts through lexical and syntactic analysis.
+
+### Features
+- Text preprocessing with spaCy
+- Lemmatization and stopword filtering
+- Word count analysis
+- Unique vocabulary analysis
+- Lexical richness calculation
+- Sentence count analysis
+- Average sentence length calculation
+
+### Output
+Results are presented in structured pandas DataFrames, allowing direct comparison of lexical and syntactic characteristics between two books.
+
+--- 
+
 ## Tools & Libraries
 - Python 3
 - spaCy
@@ -47,6 +63,7 @@ This project compares human and machine translations using simple statistical me
 - matplotlib
 - re
 - string
+- pandas
 
 ---
 
